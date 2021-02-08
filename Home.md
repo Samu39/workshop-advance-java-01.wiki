@@ -12,3 +12,4 @@
 9. itemSize (return number of item in Circular Buffer)
 10. isFull (return true, if Circular Buffer is full, and false, if not)
 11. items (return array of Circular Buffer) 
+12. clear (remove all items)
