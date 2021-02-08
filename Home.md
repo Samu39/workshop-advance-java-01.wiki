@@ -1,6 +1,6 @@
-#Workshop 01 :: Circular Buffer
+# Workshop 01 :: Circular Buffer
 
-##Method or Function
+## Method or Function
 1. init (Specific size of Circular Buffer)
 2. add (Add item into Circular Buffer)
 3. remove (Remove item out of Circular Buffer)
